@@ -1,0 +1,38 @@
+{
+  "name": "add-two-numbers-extension",
+  "displayName": "Add Two Numbers",
+  "description": "A simple VS Code extension that adds two numbers and displays the result.",
+  "version": "0.0.4",
+  "publisher": "TheGreat13",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NitinTheGreat/add-two-numbers-extension"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "addTwoNumbers.add",
+        "title": "Add Two Numbers"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  }
+}
